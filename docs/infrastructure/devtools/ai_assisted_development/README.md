@@ -31,6 +31,11 @@
 
 - [Календарь звонков (продолжение)](call_calendar.md) — как спроектировать фильтр, проверить правки и разобраться со сбоями GitHub Actions
 
+### Модуль 3. Паттерны агентной разработки
+
+- [От правила проекта к автоматической проверке](module_3.md) — границы слоёв, тесты, порог покрытия и разбор ошибок агента
+- [Практикум. Напоминание после переноса срока](reminder_checks.md) — как подобрать данные, воспроизвести ошибку и убедиться, что тест её ловит
+
 ## Как выбрать способ работы
 
 | Задача | Что использовать |
@@ -52,3 +57,4 @@
 - [Практика разработки с ИИ](https://ru.hexlet.io/courses/ai-assisted-development-workflow/lessons/intro/theory_unit)
 - [Эффективная работа с агентом](https://ru.hexlet.io/courses/ai-assisted-development-practice/lessons/intro/theory_unit)
 - [Рабочий процесс на GitHub](https://ru.hexlet.io/courses/ai-assisted-development-github-workflow/lessons/intro/theory_unit)
+- [Программа «ИИ для разработчиков»](https://ru.hexlet.io/programs/ai-for-developers) — нумерация третьего модуля взята из программы тарифа «Стандартный»
